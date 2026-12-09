@@ -1,4 +1,4 @@
-name: Build APK
+: Build APK
 on: [push]
 jobs:
   build:
@@ -20,3 +20,4 @@ jobs:
       with:
         name: apk-file
         path: bin/*.apk
+        
